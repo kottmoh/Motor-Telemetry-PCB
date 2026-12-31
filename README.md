@@ -1,6 +1,6 @@
 # Four-Layer Mixed-Signal Motor Telemetry PCB
 
-**Revision A | KiCad 9.0.7 | Design verification complete; hardware not fabricated**
+**Revision B | KiCad 9.0.7 | Design verification complete; hardware not fabricated**
 
 This project develops an editable four-layer PCB for a current-limited 12 V brushed DC motor test bench. It combines protected power entry, switching regulation, an integrated H-bridge, high-side current monitoring, temperature and tachometer inputs, and an ESP32-C3 telemetry controller. The objective is a practical instrumentation front end for a future predictive-maintenance experiment.
 
@@ -16,18 +16,20 @@ This project develops an editable four-layer PCB for a current-limited 12 V brus
 | Copper layers | 4 |
 | Electrical components / M3 holes | 41 / 4 |
 | Named electrical nets | 25 (plus 3 deliberately unconnected MCU pins) |
-| Routed track segments / through vias | 424 / 49 |
-| Total routed track length | 732.03 mm |
+| Routed track segments / through vias | 415 / 45 |
+| Total routed track length | 718.17 mm |
 | KiCad electrical-rule check (ERC) | **0 errors, 0 warnings** |
 | KiCad PCB design-rule check (DRC) | **0 violations** |
 | Unconnected items | **0** |
 | Schematic-to-PCB parity issues | **0** |
+| Explicit schematic wires / junctions | 165 / 30 |
+| Independently matched logical pins / physical numbered pads | 115 / 138 |
 | Nominal supply-current sensing gain | 1.00 V/A |
 | Current / temperature RC cutoff | 1.592 kHz |
 | H-bridge internal current-trip setting | 1.143 A nominal |
 | Planned bench continuous motor current | ≤ 0.8 A; not demonstrated |
 
-The automated results are in [ERC report](results/erc.rpt), [DRC report](results/drc.json), [routing summary](results/routing_summary.json), and [analytical results](results/analysis.json). KiCad checked the saved, zone-filled board independently of the custom routing algorithm.
+The automated results are in [ERC report](results/erc.rpt), [DRC report](results/drc.json), [routing summary](results/routing_summary.json), and [analytical results](results/analysis.json), and [independent layout/netlist audit](results/layout_audit.json). KiCad checked the saved, zone-filled board independently of the custom routing algorithm.
 
 ## 1. Functional architecture
 
@@ -39,14 +41,20 @@ The power path passes through a 2 A fuse (F1), series Schottky diode (D1), trans
 
 ## 2. Electrical schematic and PCB
 
-- [Full KiCad schematic (SVG)](docs/motor_telemetry.svg)
+- [Full wired schematic (PDF, A2)](docs/motor_telemetry.pdf) · [SVG](docs/motor_telemetry.svg)
 - [Native KiCad schematic](hardware/motor_telemetry.kicad_sch)
 - [Native four-layer PCB](hardware/motor_telemetry.kicad_pcb)
 - [KiCad project](hardware/motor_telemetry.kicad_pro)
 - [Bill of materials](results/bom.csv)
-- [Machine-readable netlist](results/design_netlist.json)
+- [Source design netlist](results/design_netlist.json) · [KiCad-exported schematic netlist (XML)](results/schematic_netlist.xml)
 
-The schematic uses local net labels and five functional areas to keep the 41 components readable. The board uses a custom local symbol library and standard KiCad footprints; opening the complete project preserves symbol resolution and footprint references.
+The schematic uses eight explicitly wired functional circuit blocks with junctions and shared rails. Net labels connect distant blocks without long crossing wires. The 165 explicit wire segments and 30 junctions are native KiCad schematic objects, not a picture of connections. The board uses a custom local symbol library and standard KiCad footprints; opening the complete project preserves symbol resolution and footprint references.
+
+![Revision B wired electrical schematic](docs/schematic_preview.png)
+
+*Open the PDF or SVG above for full-resolution pin names and component values.*
+
+![KiCad top view of Revision B](docs/board_top.png)
 
 ![Board placement coordinate map](docs/placement.png)
 
@@ -59,7 +67,9 @@ The schematic uses local net labels and five functional areas to keep the 41 com
 
 ![Front/rear copper plotted from KiCad](docs/copper.svg)
 
-The geometry includes 0.20–0.75 mm trace widths, nominal 0.65/0.30 mm routing vias, exposed-pad thermal vias provided by the standard footprints, and four M3 mounting holes. The 0.20 mm footprint drill requirement is explicitly accommodated in the project rules. Exact copper weight, dielectric spacing, finished thickness, fabrication capability, EMI and thermal rise require review before manufacturing.
+Individual KiCad copper plots: [front](docs/front_copper.svg) · [inner ground](docs/ground_plane.svg) · [inner 3.3 V](docs/logic_plane.svg) · [bottom](docs/bottom_copper.svg).
+
+The geometry includes 0.20–0.75 mm trace widths; both motor output nets use 0.45 mm pad breakout and 0.50 mm main routing. The driver VM pad is 3.553 mm from C4 (100 nF) and 9.001 mm from C2 (100 µF), measured pad-center to pad-center (not routed path length). All 41 electrical-component reference designators are visible. The board uses nominal 0.65/0.30 mm routing vias, exposed-pad thermal vias provided by the standard footprints, and four M3 mounting holes. The 0.20 mm footprint drill requirement is explicitly accommodated in the project rules. Exact copper weight, dielectric spacing, finished thickness, fabrication capability, EMI and thermal rise require review before manufacturing.
 
 ## 3. Engineering analysis
 
@@ -109,6 +119,7 @@ Use only correctly identified **3.3 V logic** for J3–J6. J3 does not supply ad
 | Schematic rules | KiCad ERC report | Pass |
 | Copper/spacing, connectivity and mechanical rules | KiCad DRC JSON, zone-filled PCB | Pass |
 | Netlist/footprint parity | KiCad DRC with schematic parity | Pass |
+| Independent pin/pad cross-check | Exported KiCad XML and actual saved PCB, 115 logical pins and 138 numbered pads | Pass |
 | Numerical design equations | Executable Python assertions and exported plots | Pass |
 | Real PCB assembly / electrical bring-up | Not performed | Pending |
 | ADC calibration, PWM/current measurement, thermal, EMI, regeneration | Not performed | Pending |
@@ -116,7 +127,16 @@ Use only correctly identified **3.3 V logic** for J3–J6. J3 does not supply ad
 
 **Not a fabrication or product-safety certification.** ERC/DRC only establish compliance with configured CAD rules, not component suitability, electrical accuracy, or functional safety. The TVS is intended for transients, not sustained motor regeneration. The reverse-polarity diode blocks energy returning to the external supply. Before fabrication, have a qualified engineer check energy management, the complete parts and land patterns (including capacitors, fusing, terminal blocks and the module), the selected stackup, copper current density, component ratings, ERC/DRC settings, antenna placement and thermal design. Do not connect to mains, high-energy battery packs, or unreviewed motors. See [bring-up plan](docs/bringup.md).
 
-## 5. Repository and reproduction
+## 5. Revision history
+
+| Revision | Engineering change |
+|---|---|
+| A | Initial CAD prototype; label-only schematic and preliminary routing |
+| B | Replaced label-only representation with wired circuit blocks; moved driver bypass and bulk capacitors closer to VM; widened motor output breakouts and routing; improved PGND connection; placed all 41 reference designators; regenerated actual CAD plots and independently audited schematic-to-PCB connectivity |
+
+Revision B checks passed on the saved schematic and zone-filled PCB. This is CAD verification, not physical testing.
+
+## 6. Repository and reproduction
 
 | Folder | Contents |
 |---|---|
@@ -138,13 +158,15 @@ python tools/engineering_analysis.py
 Push-Location hardware
 & "$kicad\kicad-cli.exe" sch erc --exit-code-violations -o ../results/erc.rpt motor_telemetry.kicad_sch
 & "$kicad\kicad-cli.exe" pcb drc --schematic-parity --format json --exit-code-violations -o ../results/drc.json motor_telemetry.kicad_pcb
+& "$kicad\kicad-cli.exe" sch export netlist --format kicadxml -o ../results/schematic_netlist.xml motor_telemetry.kicad_sch
 Pop-Location
+& "$kicad\python.exe" tools/layout_audit.py
 python tools/verify_artifacts.py
 ```
 
 The custom router uses A* on the front and bottom copper layers, controlled trace widths, via placement, pad fanout and inner-layer plane fills. KiCad's checker, rather than the router itself, establishes the recorded final rule-check results.
 
-## 6. References
+## 7. References
 
 1. Texas Instruments, [*DRV8871 Brushed DC Motor Driver With Internal Current Sense*](https://www.ti.com/lit/ds/symlink/drv8871.pdf), data sheet — pinout, current-setting relation, on-resistance, thermal-pad and decoupling guidance.
 2. Texas Instruments, [*INA180 High- and Low-Side Voltage Output Current-Sense Amplifier*](https://www.ti.com/lit/ds/symlink/ina180.pdf), data sheet — gain, common-mode voltage and pinout.
