@@ -1,7 +1,8 @@
 {
-  "passed": 7,
-  "total": 7,
+  "passed": 8,
+  "total": 8,
   "checks": {
+    "Independent PCB/XML netlist audit passes": true,
     "BOM and netlist match 41 parts": true,
     "25 distinct named nets and verified pin map": true,
     "Four copper layers, no router failures": true,

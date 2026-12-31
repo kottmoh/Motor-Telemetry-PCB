@@ -1,0 +1,62 @@
+Routing ('VIN_RAW', 'J1', 1, 'F1', 1)
+Routing ('VIN_FUSED', 'F1', 2, 'D1', 2)
+Routing ('VPROT', 'D1', 1, 'D2', 1)
+Routing ('VPROT', 'D2', 1, 'C1', 1)
+Routing ('VPROT', 'C1', 1, 'R1', 1)
+Routing ('VPROT', 'C1', 1, 'U1', 1)
+Routing ('VM', 'R1', 2, 'C2', 1)
+Routing ('VM', 'C2', 1, 'C4', 1)
+Routing ('VM', 'C4', 1, 'U2', 5)
+Routing ('MOTOR_A', 'U2', 6, 'J2', 1)
+Routing ('MOTOR_B', 'U2', 8, 'J2', 2)
+Routing ('VPROT', 'R1', 1, 'U3', 3)
+Routing ('VM', 'R1', 2, 'U3', 4)
+Routing ILIM U2 R2
+Routing I_RAW U3 R3
+Routing STRAP2 U4 R10
+Routing STRAP8 U4 R9
+Routing TEMP_RAW J4 R11
+Routing UART_RX U4 J3
+Routing UART_TX U4 J3
+Routing BOOT U4 R8
+Routing BOOT R8 SW2
+Routing I_ADC R3 C5
+Routing I_ADC C5 U4
+Routing PWM_A U2 R5
+Routing PWM_A R5 U4
+Routing PWM_B U2 R6
+Routing PWM_B R6 U4
+Routing SCL U4 R15
+Routing SCL R15 J6
+Routing SDA U4 R14
+Routing SDA R14 J6
+Routing TACH U4 C12
+Routing TACH C12 R13
+Routing TACH_RAW J5 R12
+Routing TACH_RAW R12 R13
+Routing TEMP_ADC U4 C11
+Routing TEMP_ADC C11 R11
+Routing EN U4 R7
+Routing EN R7 C10
+Routing EN C10 SW1
+Reference labels not placed: []
+Saving routed board without fill
+{
+  "components": 41,
+  "mounting_holes": 4,
+  "copper_layers": 4,
+  "nets": 25,
+  "segments": 415,
+  "vias": 45,
+  "unrouted_algorithm": [],
+  "track_length_mm": 718.16830449428,
+  "widths_mm": [
+    0.2,
+    0.25,
+    0.35,
+    0.45,
+    0.5,
+    0.6,
+    0.75
+  ]
+}

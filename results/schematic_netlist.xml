@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>hardware/motor_telemetry.kicad_sch</source>
+    <date>2026-12-31T01:25:09-0500</date>
+    <tool>Eeschema 9.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Motor telemetry controller - wired electrical schematic</title>
+        <company/>
+        <rev>B</rev>
+        <date>2026-12-31</date>
+        <source>motor_telemetry.kicad_sch</source>
+        <comment number="1" value="CAD-verified prototype; not fabricated or bench tested"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>47uF 35V</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
+      <description>Input bulk capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Input bulk capacitor</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="CapPol" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>979d0744-48d1-519a-ae76-ae5017f6f254</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>100uF 35V</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
+      <description>Motor-stage bulk; regenerative energy must be managed</description>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Motor-stage bulk; regenerative energy must be managed</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="CapPol" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4bcafbc8-a6f4-55f6-8013-89a8dc576793</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>22uF 10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cce73197-ff8b-547e-85a4-03a0ab4a4043</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100nF 50V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4e5b8bb4-e3af-5acd-979d-c5f35427679a</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100nF 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a02588e8-bda3-5c36-9cd3-e891c02b526c</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>100nF 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee1e62d1-8540-58fc-9d5c-6d3c39a47319</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>100nF 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a278b62-679d-50bf-81c8-b81ff140b567</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>10uF 10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b46dfba-d3ad-554a-88cf-54102dcf2f8a</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>100nF 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d7db42b-3457-5b51-814d-74742e1bd99e</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>1uF 10V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1957d4e2-83e8-51be-bfef-483137ca5e56</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>100nF 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9b4193d-1cdf-5116-bb77-bf14675664be</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>10nF 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Cap" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85c3b0a2-7f5e-5fc6-84c4-7e995e932289</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>SS34</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <description>Series reverse-polarity protection; cathode toward load</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description">Series reverse-polarity protection; cathode toward load</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Diode" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0dccf0b2-01e1-519a-92da-cb13cbfcaca0</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>SMAJ15A</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <description>Transient clamp; not continuous regenerative-energy sink</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description">Transient clamp; not continuous regenerative-energy sink</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="TVS" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bc0b0c7-aae3-50ef-8203-49df7659a318</tstamps>
+    </comp>
+    <comp ref="F1">
+      <value>2A 75V fuse</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <datasheet>https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/surface-mount-fuses/nano-2-fuses/458/0458002</datasheet>
+      <description>Verify time-current curve and inrush before fabrication</description>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet">https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/surface-mount-fuses/nano-2-fuses/458/0458002</field>
+        <field name="Description">Verify time-current curve and inrush before fabrication</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Fuse" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>143558f5-87dc-5050-be77-635a014caf05</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>12V INPUT</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <description>Current-limited isolated 12 V DC supply only</description>
+      <fields>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Current-limited isolated 12 V DC supply only</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Conn2" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb77d123-9242-5796-ba5b-a4a66d98831b</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>MOTOR OUT</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Conn2L" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aa47f762-b53e-5605-8108-9a45079a9591</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>3.3V UART</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <description>3.3 V logic; external USB-TTL adapter, no VCC pin</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">3.3 V logic; external USB-TTL adapter, no VCC pin</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Conn3" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efb67bfe-7b5c-55f9-8038-106dac5c0afb</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>TMP36 EXT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <description>External TMP36 3-pin sensor; cable pin order as labeled</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">External TMP36 3-pin sensor; cable pin order as labeled</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Conn3" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a255a7f-091c-546e-847f-ba32a7abe9f0</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>TACH EXT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <description>3.3 V open-drain tach input ONLY</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">3.3 V open-drain tach input ONLY</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Conn3" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7f3eae9-c787-5d09-9127-1e9938f6b0cd</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>I2C EXT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <description>3.3 V I2C expansion, optional external sensor</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">3.3 V I2C expansion, optional external sensor</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Conn4" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79a7a8d3-b407-5a42-bf07-635dfce24b57</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>50mR 1% 1W</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <description>2-terminal Kelvin pickup at pad edges; supply current, not winding current</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">2-terminal Kelvin pickup at pad edges; supply current, not winding current</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00363215-544a-5d28-ad47-2a76281c0746</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>56k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9f75cf62-63d7-54c9-89ec-effbf6f78f91</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>425d526b-1c67-52b3-bd79-322dbad74f30</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40ceb0d0-ee8c-5956-983c-efa6aff74cc2</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4493d90-c122-54b7-8f0e-c6cf86911f94</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0aeca75-29b8-5749-934d-1caeffe94f0d</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e139d26b-ab4b-5552-8fa7-1d4a12025a14</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7a789ec-0525-5e89-a6f1-db18d0044037</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>469dbc7b-3ed8-547b-b5ee-bdbdf2626f2b</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2890dd24-c398-5175-858f-228ff9d5a9be</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d83d849-5328-52d5-9a6b-96a672fbdd05</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0e7e95d-98c2-5bd3-bfe4-6a1be610b1d8</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9bb7286-4865-513f-8885-2c9fc36564f0</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Res" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0f0fcf5-d30c-503a-aa2a-0c1e13a2c41f</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>RESET</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Switch" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>830b27d5-8f85-52b7-879f-dea59c614320</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>BOOT</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Switch" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>788ffa88-0558-52cc-8ff5-d788404e5e2f</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>TSR 1-2433</value>
+      <footprint>Converter_DCDC:Converter_DCDC_TRACO_TSR-1_THT</footprint>
+      <datasheet>https://www.tracopower.com/sites/default/files/products/datasheets/tsr1_datasheet.pdf</datasheet>
+      <description>1A 3.3V buck module; no custom inductor layout</description>
+      <fields>
+        <field name="Footprint">Converter_DCDC:Converter_DCDC_TRACO_TSR-1_THT</field>
+        <field name="Datasheet">https://www.tracopower.com/sites/default/files/products/datasheets/tsr1_datasheet.pdf</field>
+        <field name="Description">1A 3.3V buck module; no custom inductor layout</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Buck" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a58d3c90-baf5-59b3-a066-a24dfbc34904</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>DRV8871DDA</value>
+      <footprint>Package_SO:Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/drv8871.pdf</datasheet>
+      <description>Integrated H-bridge and current chopping</description>
+      <fields>
+        <field name="Footprint">Package_SO:Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/drv8871.pdf</field>
+        <field name="Description">Integrated H-bridge and current chopping</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Driver" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>19144d91-89ee-53d3-be0b-2aae0b5c4fb5</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>INA180A1</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/ina180.pdf</datasheet>
+      <description>Gain 20 V/V, high-side input on protected bus</description>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/ina180.pdf</field>
+        <field name="Description">Gain 20 V/V, high-side input on protected bus</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="Sense" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7b8c1e0-deda-5cd2-aa36-87d1db84616a</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>ESP32-C3-WROOM-02U</value>
+      <footprint>RF_Module:ESP32-C3-WROOM-02U</footprint>
+      <datasheet>https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.pdf</datasheet>
+      <description>External-antenna module; UART only by default, attach approved antenna before RF</description>
+      <fields>
+        <field name="Footprint">RF_Module:ESP32-C3-WROOM-02U</field>
+        <field name="Datasheet">https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.pdf</field>
+        <field name="Description">External-antenna module; UART only by default, attach approved antenna before RF</field>
+      </fields>
+      <libsource lib="MotorTelemetry" part="MCU" description="Motor telemetry schematic symbol"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="motor_telemetry.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c09a8e1d-e72a-5954-a217-0900ee21b499</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="MotorTelemetry" part="Buck">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Buck</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="VOUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Cap">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Cap</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="CapPol">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CapPol</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Conn2">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Conn2L">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn2L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Conn3">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Conn4">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Diode">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Diode</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Driver">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Driver</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="IN2" type="input"/>
+        <pin num="3" name="IN1" type="input"/>
+        <pin num="4" name="ILIM" type="passive"/>
+        <pin num="5" name="VM" type="power_in"/>
+        <pin num="6" name="OUT1" type="output"/>
+        <pin num="7" name="PGND" type="power_in"/>
+        <pin num="8" name="OUT2" type="output"/>
+        <pin num="9" name="EPAD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Fuse">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="MCU">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MCU</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="power_in"/>
+        <pin num="2" name="EN" type="input"/>
+        <pin num="3" name="IO4" type="bidirectional"/>
+        <pin num="4" name="IO5" type="bidirectional"/>
+        <pin num="5" name="IO6" type="bidirectional"/>
+        <pin num="6" name="IO7" type="bidirectional"/>
+        <pin num="7" name="IO8" type="bidirectional"/>
+        <pin num="8" name="IO9" type="bidirectional"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="IO10" type="bidirectional"/>
+        <pin num="11" name="RXD" type="input"/>
+        <pin num="12" name="TXD" type="output"/>
+        <pin num="13" name="IO18" type="bidirectional"/>
+        <pin num="14" name="IO19" type="bidirectional"/>
+        <pin num="15" name="IO3" type="bidirectional"/>
+        <pin num="16" name="IO2" type="bidirectional"/>
+        <pin num="17" name="IO1" type="bidirectional"/>
+        <pin num="18" name="IO0" type="bidirectional"/>
+        <pin num="19" name="EPAD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Res">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Res</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Sense">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Sense</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="output"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="IN+" type="input"/>
+        <pin num="4" name="IN-" type="input"/>
+        <pin num="5" name="VS" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="Switch">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">Switch</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MotorTelemetry" part="TVS">
+      <description>Motor telemetry schematic symbol</description>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TVS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Motor telemetry schematic symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="MotorTelemetry">
+      <uri>C:\Users\moham\Documents\Codex\2026-12-30\new-chat-2\outputs\motor-telemetry-pcb\hardware/MotorTelemetry.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="VOUT" pintype="power_out"/>
+      <node ref="U3" pin="5" pinfunction="VS" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="3V3" pintype="power_in"/>
+    </net>
+    <net code="2" name="/BOOT" class="Default">
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="1" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="IO9" pintype="bidirectional"/>
+    </net>
+    <net code="3" name="/EN" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="4" name="/GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="7" pinfunction="PGND" pintype="power_in"/>
+      <node ref="U2" pin="9" pinfunction="EPAD" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U4" pin="19" pinfunction="EPAD" pintype="power_in"/>
+      <node ref="U4" pin="9" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="5" name="/ILIM" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="ILIM" pintype="passive"/>
+    </net>
+    <net code="6" name="/I_ADC" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U4" pin="18" pinfunction="IO0" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="/I_RAW" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="OUT" pintype="output"/>
+    </net>
+    <net code="8" name="/MOTOR_A" class="Default">
+      <node ref="J2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="OUT1" pintype="output"/>
+    </net>
+    <net code="9" name="/MOTOR_B" class="Default">
+      <node ref="J2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="OUT2" pintype="output"/>
+    </net>
+    <net code="10" name="/PWM_A" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="IN1" pintype="input"/>
+      <node ref="U4" pin="5" pinfunction="IO6" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/PWM_B" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="IN2" pintype="input"/>
+      <node ref="U4" pin="6" pinfunction="IO7" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/SCL" class="Default">
+      <node ref="J6" pin="4" pinfunction="4" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="IO4" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/SDA" class="Default">
+      <node ref="J6" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="IO5" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/STRAP2" class="Default">
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="U4" pin="16" pinfunction="IO2" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/STRAP8" class="Default">
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="IO8" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/TACH" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="U4" pin="10" pinfunction="IO10" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/TACH_RAW" class="Default">
+      <node ref="J5" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="/TEMP_ADC" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U4" pin="17" pinfunction="IO1" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/TEMP_RAW" class="Default">
+      <node ref="J4" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="/UART_RX" class="Default">
+      <node ref="J3" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="U4" pin="11" pinfunction="RXD" pintype="input"/>
+    </net>
+    <net code="21" name="/UART_TX" class="Default">
+      <node ref="J3" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U4" pin="12" pinfunction="TXD" pintype="output"/>
+    </net>
+    <net code="22" name="/VIN_FUSED" class="Default">
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+    </net>
+    <net code="23" name="/VIN_RAW" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="24" name="/VM" class="Default">
+      <node ref="C2" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="VM" pintype="power_in"/>
+      <node ref="U3" pin="4" pinfunction="IN-" pintype="input"/>
+    </net>
+    <net code="25" name="/VPROT" class="Default">
+      <node ref="C1" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VIN" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="IN+" pintype="input"/>
+    </net>
+    <net code="26" name="unconnected-(U4-IO3-Pad15)" class="Default">
+      <node ref="U4" pin="15" pinfunction="IO3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(U4-IO18-Pad13)" class="Default">
+      <node ref="U4" pin="13" pinfunction="IO18" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(U4-IO19-Pad14)" class="Default">
+      <node ref="U4" pin="14" pinfunction="IO19" pintype="bidirectional+no_connect"/>
+    </net>
+  </nets>
+</export>

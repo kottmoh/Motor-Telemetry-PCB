@@ -1,0 +1,44 @@
+{
+  "revision": "B",
+  "schematic_components": 41,
+  "logical_pins_compared": 115,
+  "physical_numbered_pads_compared": 138,
+  "named_nets": 25,
+  "drawn_wire_segments": 165,
+  "junctions": 30,
+  "copper_layers": 4,
+  "visible_reference_designators": 41,
+  "track_segments": 415,
+  "discrete_routing_vias": 45,
+  "track_length_mm": 718.168,
+  "filled_zones": [
+    {
+      "layer": "B.Cu",
+      "net": "/GND",
+      "filled": true
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "/GND",
+      "filled": true
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "/+3V3",
+      "filled": true
+    }
+  ],
+  "motor_output_trace_widths_mm": {
+    "MOTOR_A": [
+      0.45,
+      0.5
+    ],
+    "MOTOR_B": [
+      0.45,
+      0.5
+    ]
+  },
+  "driver_VM_to_C4_positive_pad_center_mm": 3.553,
+  "driver_VM_to_C2_positive_pad_center_mm": 9.001,
+  "errors": []
+}
