@@ -41,8 +41,8 @@ PARTS=[
  P("C3","22uF 10V","Cap",C1206,["+3V3","GND"],(27,24),(342.9,29.21)),
  P("C7","100nF 16V","Cap",C0805,["+3V3","GND"],(29,27),(389.89,29.21)),
  P("R1","50mR 1% 1W","Res",R2512,["VPROT","VM"],(55,8),(24.13,78.74),0,"Vishay","WSL2512R0500FEA",note="2-terminal Kelvin pickup at pad edges; supply current, not winding current"),
- P("C2","100uF 35V","CapPol",CP,["VM","GND"],(68,7),(73.66,78.74),0,note="Motor-stage bulk; regenerative energy must be managed"),
- P("C4","100nF 50V","Cap",C0805,["VM","GND"],(77,16),(123.19,78.74)),
+ P("C2","100uF 35V","CapPol",CP,["VM","GND"],(78,30.5),(73.66,78.74),0,note="Motor-stage bulk; regenerative energy must be managed"),
+ P("C4","100nF 50V","Cap",C0805,["VM","GND"],(76,25.5),(123.19,78.74)),
  P("U2","DRV8871DDA","Driver","Package_SO:Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias",["GND","PWM_B","PWM_A","ILIM","VM","MOTOR_A","GND","MOTOR_B","GND"],(69,22),(191.77,91.44),0,"Texas Instruments","DRV8871DDAR",TI_DRV,"Integrated H-bridge and current chopping"),
  P("J2","MOTOR OUT","Conn2",TERM,["MOTOR_A","MOTOR_B"],(86,16),(266.7,78.74)),
  P("R2","56k 1%","Res",R0805,["ILIM","GND"],(60,28),(315.0,78.74)),
@@ -95,6 +95,7 @@ SYMS={
 # Net names as used on schematic and PCB
 NETS=sorted({n for p in PARTS for n in p.pins.values() if n})
 BOARD=(96,68)
+
 
 
 

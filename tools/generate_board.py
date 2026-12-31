@@ -185,14 +185,15 @@ jobs=[
 ("VPROT","D1",1,"D2",1,POWER),("VPROT","D2",1,"C1",1,POWER),
 ("VPROT","C1",1,"R1",1,POWER),("VPROT","C1",1,"U1",1,.60),
 ("VM","R1",2,"C2",1,POWER),("VM","C2",1,"C4",1,.50),
-("VM","C4",1,"U2",5,.50),("MOTOR_A","U2",6,"J2",1,.4),("MOTOR_B","U2",8,"J2",2,.4),
+("VM","C4",1,"U2",5,.50),("MOTOR_A","U2",6,"J2",1,.50),("MOTOR_B","U2",8,"J2",2,.50),
 ("VPROT","R1",1,"U3",3,SIGNAL),("VM","R1",2,"U3",4,SIGNAL)]
-connected=set()
+connected=set();breakout_vias=[]
 for pin in [2,3,4,5,6,8]:
-    p=group_pad("U2",pin); xy=p["p"]; target=(round((xy[0]+(-1.75 if pin<=4 else 1.75))/STEP)*STEP,round(xy[1]/STEP)*STEP); add_track(p["net"],0,xy,target,.20); p["p"]=target
-    if pin in [2,3,4,6]:
-        add_via(p["net"],target);p["layers"]=[0,1]
-connect("GND","U2",1,"U2",9,.20);connect("GND","U2",7,"U2",9,.20)
+    p=group_pad("U2",pin); xy=p["p"]; target=(round((xy[0]+(-1.75 if pin<=4 else 1.75))/STEP)*STEP,round(xy[1]/STEP)*STEP); add_track(p["net"],0,xy,target,.45 if pin in [5,6,8] else .20); p["p"]=target
+    if pin in [2,3,4,6,8]:
+        add_via(p["net"],target);p["layers"]=[0,1];breakout_vias.append((p["net"],target))
+connect("GND","U2",1,"U2",9,.20);connect("GND","U2",7,"U2",9,.35)
+p=group_pad("U2",7);xy=p["p"];target=(round((xy[0]+1.75)/STEP)*STEP,round(xy[1]/STEP)*STEP);add_track("GND",0,xy,target,.45);add_via("GND",target)
 for job in jobs:
     print("Routing",job[:5],flush=True);connect(*job); connected.add(job[0])
 # Plane fanout for SMT pads. All PTH pads inherently reach both inner planes.
@@ -228,13 +229,46 @@ for key,g in by.items():
     if key[0] in ("SW1","SW2") and key[1]=="1":
         for p in g[1:]:
             if not route(g[0]["net"],g[0],p,.25):fail.append([g[0]["net"],key[0],"duplicate pad"])
+# Remove redundant pre-positioned signal vias when the net routed entirely on F.Cu.
+for net,xy in breakout_vias:
+    used=any(t["net"]==net and t["l"]==1 and (math.dist(t["p"],xy)<.002 or math.dist(t["q"],xy)<.002) for t in segments)
+    if not used:
+        for t in list(b.GetTracks()):
+            if isinstance(t,k.PCB_VIA) and t.GetNetname()=="/"+net and math.dist(pos(t.GetPosition()),xy)<.002:b.Remove(t)
+        vias[:]=[d for d in vias if not(d["net"]==net and math.dist(d["p"],xy)<.002)]
 # Identifiable silk legend; deliberately omit marketing claims.
 def silk(s,x,y,sz=1.2):
     t=k.PCB_TEXT(b);t.SetText(s);t.SetPosition(vec((x,y)));t.SetTextSize(k.VECTOR2I(iu(sz),iu(sz)));t.SetTextThickness(iu(.18));t.SetLayer(k.F_SilkS);b.Add(t)
-silk("MOTOR TELEMETRY / REV A",40,62,1.15)
-silk("12V DC ONLY",8,31);silk("H-BRIDGE",77,30);silk("UART 3V3",76,34,.95);silk("TMP36",87,39,.95);silk("TACH",87,49,.95);silk("I2C",87,59,.95);silk("NO MAINS",18,64,1.1)
+silk("MOTOR TELEMETRY / REV B",40,62,1.15)
+silk("12V DC ONLY",8,31);silk("H-BRIDGE",68,31);silk("UART 3V3",76,40,.95);silk("TMP36",87,39,.95);silk("TACH",87,49,.95);silk("I2C",87,59,.95);silk("NO MAINS",18,64,1.1)
 # Position reference text at footprint defaults. Explicitly hide on-board value text.
-for fp in fplist.values():fp.Value().SetVisible(False);fp.Reference().SetVisible(False)
+# Place readable reference designators outside actual front courtyard rectangles.
+def bbox_mm(item):
+    z=item.GetBoundingBox();a=pos(z.GetOrigin());c=pos(z.GetEnd());return (a[0],a[1],c[0],c[1])
+def merge(bb):return (min(z[0] for z in bb),min(z[1] for z in bb),max(z[2] for z in bb),max(z[3] for z in bb))
+def collision(a,c,m=.28):return not(a[2]+m<c[0] or c[2]+m<a[0] or a[3]+m<c[1] or c[3]+m<a[1])
+courts={}
+for fp in b.GetFootprints():
+    z=[bbox_mm(d) for d in fp.GraphicalItems() if d.GetLayer()==k.F_CrtYd]
+    courts[fp.GetReference()]=merge(z or [bbox_mm(p) for p in fp.Pads()])
+reserved=[bbox_mm(item) for item in b.GetDrawings() if isinstance(item,k.PCB_TEXT)]
+not_labelled=[]
+for fp in sorted(fplist.values(),key=lambda f:f.GetReference()):
+    fp.Value().SetVisible(False);ref=fp.Reference();ref.SetVisible(False)
+    x0,y0,x1,y1=courts[fp.GetReference()];cx,cy=(x0+x1)/2,(y0+y1)/2
+    size=.8;ww=len(fp.GetReference())*.74+.5;hh=1.2
+    choices=[]
+    for e in [.70,1.3,2.0,3.0,4.0]:
+        for shift in [0,-1.5,1.5,-3,3]:
+            choices.extend([(cx+shift,y0-e-hh/2),(cx+shift,y1+e+hh/2),(x0-e-ww/2,cy+shift),(x1+e+ww/2,cy+shift)])
+    for x,y in choices:
+        bb=(x-ww/2,y-hh/2,x+ww/2,y+hh/2)
+        if bb[0]<.65 or bb[1]<.65 or bb[2]>W-.65 or bb[3]>H-.65:continue
+        if any(collision(bb,c) for c in list(courts.values())+reserved):continue
+        ref.SetPosition(vec((x,y)));ref.SetTextSize(k.VECTOR2I(iu(size),iu(size)));ref.SetTextThickness(iu(.13));ref.SetTextAngle(k.EDA_ANGLE(0,k.DEGREES_T));ref.SetLayer(k.F_SilkS);ref.SetVisible(True)
+        reserved.append(bb);break
+    else:not_labelled.append(fp.GetReference())
+print("Reference labels not placed:",not_labelled,flush=True)
 print("Saving routed board without fill",flush=True)
 filename=HW/"motor_telemetry.kicad_pcb"
 k.SaveBoard(str(filename),b)
@@ -246,6 +280,9 @@ with (OUT/"placement.csv").open("w",newline="",encoding="utf-8") as fh:
     wri=csv.writer(fh);wri.writerow(["reference","x_mm_from_left","y_mm_from_top","rotation_deg","value"])
     for p in PARTS:wri.writerow([p.ref,*p.xy,p.rotation,p.value])
 if fail:sys.exit(2)
+
+
+
 
 
 
