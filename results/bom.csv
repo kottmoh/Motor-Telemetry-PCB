@@ -1,0 +1,42 @@
+Reference,Value,Footprint,Manufacturer,Suggested MPN,Datasheet,Notes
+J1,12V INPUT,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,,,Current-limited isolated 12 V DC supply only
+F1,2A 75V fuse,Fuse:Fuse_1206_3216Metric,Littelfuse,0458002,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/surface-mount-fuses/nano-2-fuses/458/0458002,Verify time-current curve and inrush before fabrication
+D1,SS34,Diode_SMD:D_SMB,Vishay,SS34-E3/57T,,Series reverse-polarity protection; cathode toward load
+D2,SMAJ15A,Diode_SMD:D_SMA,Littelfuse,SMAJ15A,,Transient clamp; not continuous regenerative-energy sink
+C1,47uF 35V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,,,,Input bulk capacitor
+U1,TSR 1-2433,Converter_DCDC:Converter_DCDC_TRACO_TSR-1_THT,TRACO Power,TSR 1-2433,https://www.tracopower.com/sites/default/files/products/datasheets/tsr1_datasheet.pdf,1A 3.3V buck module; no custom inductor layout
+C3,22uF 10V,Capacitor_SMD:C_1206_3216Metric,,,,
+C7,100nF 16V,Capacitor_SMD:C_0805_2012Metric,,,,
+R1,50mR 1% 1W,Resistor_SMD:R_2512_6332Metric,Vishay,WSL2512R0500FEA,,"2-terminal Kelvin pickup at pad edges; supply current, not winding current"
+C2,100uF 35V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,,,,Motor-stage bulk; regenerative energy must be managed
+C4,100nF 50V,Capacitor_SMD:C_0805_2012Metric,,,,
+U2,DRV8871DDA,Package_SO:Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias,Texas Instruments,DRV8871DDAR,https://www.ti.com/lit/ds/symlink/drv8871.pdf,Integrated H-bridge and current chopping
+J2,MOTOR OUT,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,,,
+R2,56k 1%,Resistor_SMD:R_0805_2012Metric,,,,
+R5,47k,Resistor_SMD:R_0805_2012Metric,,,,
+R6,47k,Resistor_SMD:R_0805_2012Metric,,,,
+U3,INA180A1,Package_TO_SOT_SMD:SOT-23-5,Texas Instruments,INA180A1IDBVR,https://www.ti.com/lit/ds/symlink/ina180.pdf,"Gain 20 V/V, high-side input on protected bus"
+C6,100nF 16V,Capacitor_SMD:C_0805_2012Metric,,,,
+R3,1k,Resistor_SMD:R_0805_2012Metric,,,,
+C5,100nF 16V,Capacitor_SMD:C_0805_2012Metric,,,,
+U4,ESP32-C3-WROOM-02U,RF_Module:ESP32-C3-WROOM-02U,Espressif,ESP32-C3-WROOM-02U-N4,https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.pdf,"External-antenna module; UART only by default, attach approved antenna before RF"
+C8,10uF 10V,Capacitor_SMD:C_1206_3216Metric,,,,
+C9,100nF 16V,Capacitor_SMD:C_0805_2012Metric,,,,
+R7,10k,Resistor_SMD:R_0805_2012Metric,,,,
+C10,1uF 10V,Capacitor_SMD:C_0805_2012Metric,,,,
+R8,10k,Resistor_SMD:R_0805_2012Metric,,,,
+R9,10k,Resistor_SMD:R_0805_2012Metric,,,,
+R10,10k,Resistor_SMD:R_0805_2012Metric,,,,
+SW1,RESET,Button_Switch_THT:SW_PUSH_6mm,,,,
+SW2,BOOT,Button_Switch_THT:SW_PUSH_6mm,,,,
+J3,3.3V UART,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,,,"3.3 V logic; external USB-TTL adapter, no VCC pin"
+J4,TMP36 EXT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,,,External TMP36 3-pin sensor; cable pin order as labeled
+R11,1k,Resistor_SMD:R_0805_2012Metric,,,,
+C11,100nF 16V,Capacitor_SMD:C_0805_2012Metric,,,,
+J5,TACH EXT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,,,3.3 V open-drain tach input ONLY
+R12,10k,Resistor_SMD:R_0805_2012Metric,,,,
+R13,1k,Resistor_SMD:R_0805_2012Metric,,,,
+C12,10nF 16V,Capacitor_SMD:C_0805_2012Metric,,,,
+J6,I2C EXT,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,,,,"3.3 V I2C expansion, optional external sensor"
+R14,4.7k,Resistor_SMD:R_0805_2012Metric,,,,
+R15,4.7k,Resistor_SMD:R_0805_2012Metric,,,,

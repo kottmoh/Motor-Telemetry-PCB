@@ -1,0 +1,363 @@
+{
+  "J1": {
+    "value": "12V INPUT",
+    "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+    "pins": {
+      "1": "VIN_RAW",
+      "2": "GND"
+    }
+  },
+  "F1": {
+    "value": "2A 75V fuse",
+    "footprint": "Fuse:Fuse_1206_3216Metric",
+    "pins": {
+      "1": "VIN_RAW",
+      "2": "VIN_FUSED"
+    }
+  },
+  "D1": {
+    "value": "SS34",
+    "footprint": "Diode_SMD:D_SMB",
+    "pins": {
+      "1": "VPROT",
+      "2": "VIN_FUSED"
+    }
+  },
+  "D2": {
+    "value": "SMAJ15A",
+    "footprint": "Diode_SMD:D_SMA",
+    "pins": {
+      "1": "VPROT",
+      "2": "GND"
+    }
+  },
+  "C1": {
+    "value": "47uF 35V",
+    "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+    "pins": {
+      "1": "VPROT",
+      "2": "GND"
+    }
+  },
+  "U1": {
+    "value": "TSR 1-2433",
+    "footprint": "Converter_DCDC:Converter_DCDC_TRACO_TSR-1_THT",
+    "pins": {
+      "1": "VPROT",
+      "2": "GND",
+      "3": "+3V3"
+    }
+  },
+  "C3": {
+    "value": "22uF 10V",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "C7": {
+    "value": "100nF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "R1": {
+    "value": "50mR 1% 1W",
+    "footprint": "Resistor_SMD:R_2512_6332Metric",
+    "pins": {
+      "1": "VPROT",
+      "2": "VM"
+    }
+  },
+  "C2": {
+    "value": "100uF 35V",
+    "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+    "pins": {
+      "1": "VM",
+      "2": "GND"
+    }
+  },
+  "C4": {
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "pins": {
+      "1": "VM",
+      "2": "GND"
+    }
+  },
+  "U2": {
+    "value": "DRV8871DDA",
+    "footprint": "Package_SO:Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias",
+    "pins": {
+      "1": "GND",
+      "2": "PWM_B",
+      "3": "PWM_A",
+      "4": "ILIM",
+      "5": "VM",
+      "6": "MOTOR_A",
+      "7": "GND",
+      "8": "MOTOR_B",
+      "9": "GND"
+    }
+  },
+  "J2": {
+    "value": "MOTOR OUT",
+    "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+    "pins": {
+      "1": "MOTOR_A",
+      "2": "MOTOR_B"
+    }
+  },
+  "R2": {
+    "value": "56k 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "ILIM",
+      "2": "GND"
+    }
+  },
+  "R5": {
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "PWM_A",
+      "2": "GND"
+    }
+  },
+  "R6": {
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "PWM_B",
+      "2": "GND"
+    }
+  },
+  "U3": {
+    "value": "INA180A1",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "pins": {
+      "1": "I_RAW",
+      "2": "GND",
+      "3": "VPROT",
+      "4": "VM",
+      "5": "+3V3"
+    }
+  },
+  "C6": {
+    "value": "100nF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "R3": {
+    "value": "1k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "I_RAW",
+      "2": "I_ADC"
+    }
+  },
+  "C5": {
+    "value": "100nF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "pins": {
+      "1": "I_ADC",
+      "2": "GND"
+    }
+  },
+  "U4": {
+    "value": "ESP32-C3-WROOM-02U",
+    "footprint": "RF_Module:ESP32-C3-WROOM-02U",
+    "pins": {
+      "1": "+3V3",
+      "2": "EN",
+      "3": "SCL",
+      "4": "SDA",
+      "5": "PWM_A",
+      "6": "PWM_B",
+      "7": "STRAP8",
+      "8": "BOOT",
+      "9": "GND",
+      "10": "TACH",
+      "11": "UART_RX",
+      "12": "UART_TX",
+      "13": null,
+      "14": null,
+      "15": null,
+      "16": "STRAP2",
+      "17": "TEMP_ADC",
+      "18": "I_ADC",
+      "19": "GND"
+    }
+  },
+  "C8": {
+    "value": "10uF 10V",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "C9": {
+    "value": "100nF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "R7": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "EN"
+    }
+  },
+  "C10": {
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "pins": {
+      "1": "EN",
+      "2": "GND"
+    }
+  },
+  "R8": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "BOOT"
+    }
+  },
+  "R9": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "STRAP8"
+    }
+  },
+  "R10": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "STRAP2"
+    }
+  },
+  "SW1": {
+    "value": "RESET",
+    "footprint": "Button_Switch_THT:SW_PUSH_6mm",
+    "pins": {
+      "1": "EN",
+      "2": "GND"
+    }
+  },
+  "SW2": {
+    "value": "BOOT",
+    "footprint": "Button_Switch_THT:SW_PUSH_6mm",
+    "pins": {
+      "1": "BOOT",
+      "2": "GND"
+    }
+  },
+  "J3": {
+    "value": "3.3V UART",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "UART_TX",
+      "3": "UART_RX"
+    }
+  },
+  "J4": {
+    "value": "TMP36 EXT",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND",
+      "3": "TEMP_RAW"
+    }
+  },
+  "R11": {
+    "value": "1k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "TEMP_RAW",
+      "2": "TEMP_ADC"
+    }
+  },
+  "C11": {
+    "value": "100nF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "pins": {
+      "1": "TEMP_ADC",
+      "2": "GND"
+    }
+  },
+  "J5": {
+    "value": "TACH EXT",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND",
+      "3": "TACH_RAW"
+    }
+  },
+  "R12": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "TACH_RAW"
+    }
+  },
+  "R13": {
+    "value": "1k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "TACH_RAW",
+      "2": "TACH"
+    }
+  },
+  "C12": {
+    "value": "10nF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "pins": {
+      "1": "TACH",
+      "2": "GND"
+    }
+  },
+  "J6": {
+    "value": "I2C EXT",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND",
+      "3": "SDA",
+      "4": "SCL"
+    }
+  },
+  "R14": {
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "SDA"
+    }
+  },
+  "R15": {
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "SCL"
+    }
+  }
+}

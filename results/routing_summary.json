@@ -1,0 +1,18 @@
+{
+  "components": 41,
+  "mounting_holes": 4,
+  "copper_layers": 4,
+  "nets": 25,
+  "segments": 424,
+  "vias": 49,
+  "unrouted_algorithm": [],
+  "track_length_mm": 732.0288327056725,
+  "widths_mm": [
+    0.2,
+    0.25,
+    0.4,
+    0.5,
+    0.6,
+    0.75
+  ]
+}

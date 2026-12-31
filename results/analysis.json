@@ -1,0 +1,11 @@
+{
+  "current_transfer_V_per_A": 1.0,
+  "current_trip_nominal_A": 1.1428571428571428,
+  "current_filter_fc_Hz": 1591.5494309189537,
+  "tach_filter_fc_Hz": 15915.494309189537,
+  "shunt_loss_at_0p8A_W": 0.03200000000000001,
+  "driver_typical_conduction_loss_at_0p8A_W": 0.36160000000000003,
+  "TMP36_nominal_output_25C_V": 0.75,
+  "board_width_mm": 96,
+  "board_height_mm": 68
+}
